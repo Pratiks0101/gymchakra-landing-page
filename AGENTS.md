@@ -15,3 +15,11 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## Project Rules — gymchakra-landing
+
+- **Domain & Repo Separation:** Marketing site for `gymchakra.co.in` lives in `gymchakra-landing-page` (separate from the SaaS app at `app.gymchakra.co.in`). Never add Supabase, auth, RLS, API routes, or PII.
+- **CTAs:** Route primary actions to `https://app.gymchakra.co.in/signup` and `https://app.gymchakra.co.in/login`.
+- **Visual System:** Match the GymChakra Fitness dark/light operational aesthetic (obsidian/slate dark cards, crisp light mode toggle, emerald primary accents, left icon rail, KPI cards, area chart, calendar widget) elevated with Vibrant.design mood references and selective Aceternity UI framing.
+- **Interactive Fake UI:** Keep `src/components/walkthrough/GymChakraWalkthrough.tsx` 100% client-side with mock data in `src/data/mockWalkthrough.ts`. Support dark/light preview toggle, `layoutId` tabs, `AnimatePresence` feeds, and `useReducedMotion()`. Keep heavy 3D/shader layers out of the mockup.
+- **Verification:** Run `npx tsc --noEmit`, `npm run lint`, and `npm run build` before finishing.
