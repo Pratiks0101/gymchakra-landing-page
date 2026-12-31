@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import FloatingWhatsApp from "../components/FloatingWhatsapp";
 import "./globals.css";
 
 const SITE_URL = "https://gymchakra.co.in";
@@ -51,6 +52,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
         />
         {children}
+        <FloatingWhatsApp />
       </body>
     </html>
   );
